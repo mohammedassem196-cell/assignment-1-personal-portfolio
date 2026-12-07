@@ -1,0 +1,227 @@
+.container{
+  width: 90%;
+  background-color: white;
+  margin-inline: auto;
+}
+.fist {
+  width: 100%;
+  background-color: #123458;
+  border-radius: 15px;
+  padding-bottom: 20px;
+  padding-top: 10px;
+  margin-bottom: 10px;
+  text-align: center;
+  box-sizing: border-box;
+}
+.fist h1,
+.fist p {
+  color: white;
+}
+.terms div {
+  color: white;
+  background-color: #4e8d9c;
+  padding: 5px;
+  border-radius: 20px;
+  display: inline-block;
+}
+.about {
+  width: 100%;
+  background-color: #f4f0eb;
+  border-radius: 15px;
+  padding-top: 10px;
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-bottom: 10px;
+  box-sizing: border-box;
+  margin-bottom: 10px;
+}
+.about img {
+  width: 5%;
+  border-radius: 20px;
+  margin-right: 10px;
+
+  float: left;
+}
+.about .title {
+
+  display: inline-block;
+}
+.about .title span {
+  color: blue;
+}
+.about button {
+  color: white;
+  background-color: #123458;
+  border: none;
+  padding: 15px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.skills {
+  background-color: #f4f0eb;
+  box-sizing: border-box;
+  padding-top: 10px;
+  padding-left: 10px;
+  padding-bottom: 10px;
+  padding-right: 10px;
+  border-radius: 15px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.skills .h,
+.skills .c,
+.skills .r,
+.skills .j{
+  width: 25%;
+  float: left;
+  
+  
+}
+.clear{
+  clear: both;
+}
+
+.skills .html {
+  
+  background-color: #4e8d9c;
+  border-radius: 20px;
+  padding: 20px;
+  margin-right: 10px;
+  
+}
+.skills .css {
+  
+  background-color: #4e8d9c;
+  border-radius: 20px;
+  padding: 20px;
+  margin-right: 10px;
+  
+}
+.skills .js {
+  
+  background-color: #4e8d9c;
+  border-radius: 20px;
+  padding: 20px;
+  margin-right: 10px;
+  
+}
+.skills .react {
+  
+  background-color: #4e8d9c;
+  border-radius: 20px;
+  padding: 20px;
+  
+  
+}
+
+
+.profile-section{
+  background-color:#f4f0eb ;
+   box-sizing: border-box;
+  padding-top: 10px;
+  padding-left: 10px;
+  padding-bottom: 10px;
+  padding-right: 10px;
+  border-radius: 15px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.profile-card{
+  background-color: #4E8D9C;
+  border-radius: 20px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  border-left: solid #123458 5px;
+  margin-bottom: 20px;
+
+
+}
+.profile-card img{
+  width: 5%;
+  border-radius: 20px;
+  margin-right: 20px;
+  margin-left: 20px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  float: left;
+}
+.A{
+  clear: both;
+}
+.profile-section .profile-card p{
+  margin-left: 20px;
+}
+.profile-section .profile-card span{
+  color: white;
+}
+
+.card{
+   background-color: #4E8D9C;
+   border-radius: 20px;
+   padding-top: 20px;
+  padding-bottom: 20px;
+  border-left: solid #123458 5px;
+}
+.card img{
+  width: 5%;
+  border-radius: 20px;
+  margin-right: 20px;
+  margin-left: 20px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  float: left;
+}
+.B{
+  clear: both;
+}
+.profile-section .card span{
+  color: white;
+}
+
+.profile-section .card p{
+  margin-left: 20px;
+}
+
+
+.contant{
+  background-color: #123458;
+  padding: 20px 20px;
+  border-radius: 15px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+
+}
+.contant h2,
+.contant p{
+  color: white;
+}
+
+
+.contant a{
+  background-color: #4E8D9C;
+  border-radius: 20px;
+  padding: 5px 5px;
+  
+
+}
+
+.last{
+  background-color:#0B132B ;
+  text-align: center;
+  border-radius: 15px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+
+
+.last p{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: white;
+}
+.last span{
+  color: #5B91A3;
+}
+
+
